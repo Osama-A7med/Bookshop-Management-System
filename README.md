@@ -73,3 +73,30 @@ Compile the project using a C++ compiler:
 
 ```bash
 g++ main.cpp BookshopApp.cpp Book.cpp Inventory.cpp Customer.cpp OrderItem.cpp Sale.cpp StorageManager.cpp User.cpp Admin.cpp Cashier.cpp -o Bookshop
+
+## Login Credentials
+
+### Admin
+- Username: `admin`
+- Password: `admin123`
+
+### Cashier
+- Username: `cashier`
+- Password: `cashier123`
+
+## Data Storage
+
+The application uses text files to save and load:
+- Books
+- Customers
+- Sales
+
+This allows data to remain available after restarting the application.
+
+## Project Status
+
+**Status: Completed – Initial Console Version**
+
+## Authors
+
+Developed as a university OOP project.
