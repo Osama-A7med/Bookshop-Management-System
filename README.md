@@ -72,7 +72,7 @@ Main classes include:
 Compile the project using a C++ compiler:
 
 ```bash
-g++ main.cpp BookshopApp.cpp Book.cpp Inventory.cpp Customer.cpp OrderItem.cpp Sale.cpp StorageManager.cpp User.cpp Admin.cpp Cashier.cpp -o Bookshop
+g++ main.cpp BookshopApp.cpp Book.cpp Inventory.cpp Customer.cpp OrderItem.cpp Sale.cpp StorageManager.cpp User.cpp Admin.cpp Cashier.cpp -o Bookshop```
 
 ## Login Credentials
 
