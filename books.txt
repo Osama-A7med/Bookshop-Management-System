@@ -1,0 +1,6 @@
+afe5292623436|CleanCode|anyone|coding|50|10
+9781001|Clean Code|Robert Martin|Programminging|300|10
+9781002|The Programatic Programmer|David Thomas|coding|450|8
+9781003|Intorduction To Algorithm|Thomas Cormen|Computer science|700|9
+9781004|Python Carsh course|Eric Matthes|Prigramming|350|55
+9781005|Clean Architecture|Robert Martin|Software Engineering|500|4
